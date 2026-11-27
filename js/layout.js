@@ -29,15 +29,48 @@ const FOOTER_HTML = `
     <div class="container footer-grid">
       <div>
         <h3>Skihütte</h3>
-        <p>Riesmatt King<br>4317 Wegenstetten</p>
+        <p>Riesmatt<br>4317 Wegenstetten</p>
       </div>
       <div>
         <h3>Kontakt</h3>
-        <!-- tel: and mailto: links let visitors call or write with one tap on a phone -->
-        <p>
-          <a href="tel:+41799604317">079 960 43 17</a><br>
-          <a href="mailto:foehrlimatt@gmail.com">foehrlimatt@gmail.com</a>
-        </p>
+        <p>Am liebsten per WhatsApp oder E-Mail – wir antworten so schnell wie möglich.</p>
+
+        <!--
+          Contact links with icons. The icons are drawn right here (SVG),
+          so nothing is loaded from WhatsApp or Instagram until someone clicks.
+          WhatsApp: wa.me/ + number in international format without + or spaces.
+          Instagram: replace INSTAGRAM_NAME with the account name.
+        -->
+        <ul class="contact-links">
+          <li>
+            <a href="https://wa.me/41799604317" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9.2 7.6c.3-.3.8-.3 1 .1l.9 1.6c.2.3.1.7-.1.9l-.6.6c.5 1.1 1.4 2 2.5 2.5l.6-.6c.2-.2.6-.3.9-.1l1.6.9c.4.2.4.7.1 1l-.8.8c-.6.6-1.6.7-2.4.3a9 9 0 0 1-4-4c-.4-.8-.3-1.8.3-2.4Z" fill="currentColor"/>
+              </svg>
+              WhatsApp 079 960 43 17
+            </a>
+          </li>
+          <li>
+            <a href="mailto:foehrlimatt@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+              foehrlimatt@gmail.com
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/INSTAGRAM_NAME/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+              Instagram
+            </a>
+          </li>
+        </ul>
       </div>
       <div>
         <h3>Rechtliches</h3>
