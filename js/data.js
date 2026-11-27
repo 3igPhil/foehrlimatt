@@ -13,20 +13,20 @@ const SITE_DATA = {
 
   // Opening days of the bar. Add the dates for the coming month here.
   openingDays: [
-    { date: "2027-01-16", from: "09:30", to: "19:00", note: "Lauberhorn Abfahrt der Männer" },
-    { date: "2027-01-17", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-02-20", from: "09:30", to: "19:00", note: "Super-G Frauen Lenzerheide und Abfahrt Männer Garmisch" },
+    { date: "2027-01-16", from: "11:00", to: "16:30", note: "Lauberhorn Abfahrt der Männer" },
+    { date: "2027-01-17", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-02-20", from: "11:00", to: "19:00", note: "Super-G Frauen Lenzerheide und Abfahrt Männer Garmisch" },
     { date: "2027-02-21", from: "09:30", to: "17:00", note: "Super-G Frauen Lenzerheide" },
-    { date: "2027-03-20", from: "17:00", to: "00:00", note: "Fondueplausch mit Anmeldung" },
-    { date: "2027-04-18", from: "09:30", to: "17:00", note: "Sonntagsbrunch mit Anmeldung ab 13:00 Normaler Hüttenbetrieb" },
-    { date: "2027-05-30", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-06-27", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-07-18", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-08-15", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-09-26", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-10-17", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-11-21", from: "09:30", to: "17:00", note: "" },
-    { date: "2027-12-19", from: "09:30", to: "17:00", note: "" }
+    { date: "2027-03-20", from: "09:00", to: "16:30", note: "Fondueplausch mit Anmeldung" },
+    { date: "2027-04-18", from: "09:00", to: "16:30", note: "Sonntagsbrunch mit Anmeldung ab 13:00 Normaler Hüttenbetrieb" },
+    { date: "2027-05-30", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-06-27", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-07-18", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-08-15", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-09-26", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-10-17", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-11-21", from: "09:00", to: "16:30", note: "" },
+    { date: "2027-12-19", from: "09:00", to: "16:30", note: "" }
     
   ],
 
