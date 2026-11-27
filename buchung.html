@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hütte mieten – Skihütte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header (menu): comes from js/layout.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-banner">
+      <div class="container"><h1>Hütte mieten</h1></div>
+    </div>
+
+    <section>
+      <div class="container two-col">
+        <div class="prose">
+          <h2>Die Location</h2>
+          <p>Eine idyllischehütte über den wunderschönen Wegenstetten. Ideal für Private Events und Feiern. Die Hütte
+            bietet den Charme einer Alphütte aber ohne weite Anreise direkt hier im schönen Fricktal.
+          </p>
+          <ul>
+            <li>Die Hütte bietet platz für ca. 60 Personen</li>
+            <li>Ausstattung (Küche, Buffet, Toiletten)</li>
+            <li>Parkplätze sind verfügbar direkt vor der Hütte
+            </li>
+          </ul>
+          <h2>Preise</h2>
+          <!-- To change a price, edit the amount in the right-hand cell -->
+          <table class="price-table">
+            <tr>
+              <td>Miete der Hütte</td>
+              <td>CHF 250.–</td>
+            </tr>
+            <tr>
+              <td>Hüttenwart</td>
+              <td>CHF 50.–</td>
+            </tr>
+            <tr class="price-total">
+              <td>Total</td>
+              <td>CHF 300.–</td>
+            </tr>
+            <tr>
+              <td>Im Winter zusätzlich: Heizung (Brennholz)</td>
+              <td>CHF 30.–</td>
+            </tr>
+            <tr>
+              <td>Optional: Küchenhilfe, 2 Personen (Abwasch)</td>
+              <td>CHF 50.– / Std.</td>
+            </tr>
+          </table>
+          <p class="muted">Die weiteren Bedingungen besprechen wir gerne persönlich mit Ihnen, nachdem Sie uns Ihre Anfrage gesendet haben.</p>
+        </div>
+        <img src = "images/Skihuette_Booking.jpeg" alt = "Skihütte">
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Anfrage</h2>
+        <p class="muted">Füllen Sie das Formular aus, wir melden uns so bald wie möglich bei Ihnen.
+           Oder kontaktieren Sie uns direkt unter
+           <a href="tel:+41799604317">079 960 43 17</a> oder
+           <a href="mailto:foehrlimatt@gmail.com">foehrlimatt@gmail.com</a>.</p>
+
+        <!--
+          The form is sent to Web3Forms (web3forms.com), which emails each
+          enquiry to foehrlimatt@gmail.com. The customer's e-mail address is
+          used as reply-to, so in Gmail you can simply click "Antworten".
+
+          SETUP: get a free access key on web3forms.com (enter
+          foehrlimatt@gmail.com) and paste it below instead of
+          YOUR_ACCESS_KEY. The key is allowed to be public: it can only send
+          e-mails to you, nobody can read the enquiries with it.
+        -->
+        <form class="form" id="booking-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+          <input type="hidden" name="subject" value="Neue Mietanfrage über die Website">
+          <input type="hidden" name="from_name" value="Website Föhrlimatt">
+
+          <!-- After sending, the visitor lands on danke.html.
+               js/main.js fills in the full address automatically. -->
+          <input type="hidden" name="redirect" value="">
+
+          <!-- Spam trap: invisible to people, bots tick it and get filtered out -->
+          <input type="checkbox" name="botcheck" hidden>
+
+          <div class="form-row">
+            <label>Name *
+              <input type="text" name="name" required>
+            </label>
+            <label>E-Mail *
+              <input type="email" name="email" required>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>Telefon *
+              <input type="tel" name="telefon">
+            
+          </div>
+
+          <div class="form-row">
+            <label>Wunschdatum *
+              <input type="date" name="datum" required>
+            </label>
+            <label>Ausweichdatum
+              <input type="date" name="ausweichdatum">
+            </label>
+          </div>
+
+          <label>Art des Anlasses *
+            <select name="anlass" required>
+              <option value="">Bitte wählen</option>
+              <option>Geburtstag</option>
+              <option>Firmenanlass</option>
+              <option>Vereinsanlass</option>
+              <option>Hochzeit</option>
+              <option>Anderes</option>
+            </select>
+          </label>
+
+          <label>Nachricht
+            <textarea name="nachricht" rows="5"></textarea>
+          </label>
+
+          <label class="checkbox">
+            <input type="checkbox" name="datenschutz" required>
+            <span>Ich habe die <a href="impressum.html#datenschutz">Datenschutzerklärung</a> gelesen und bin einverstanden. *</span>
+          </label>
+
+          <div>
+            <button type="submit" class="button">Anfrage senden</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: comes from js/layout.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

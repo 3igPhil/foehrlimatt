@@ -1,0 +1,9 @@
+# Files and folders listed here are NOT uploaded to GitHub.
+# The repository is public, so keep anything private out of it.
+
+# Settings for Claude, not part of the website
+.claude/
+
+# Windows / OneDrive helper files
+Thumbs.db
+desktop.ini

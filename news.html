@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News – Skihütte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header (menu): comes from js/layout.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-banner">
+      <div class="container"><h1>News &amp; Anlässe</h1></div>
+    </div>
+
+    <section>
+      <div class="container">
+        <h2>Special Events</h2>
+        <!-- No data-limit: shows all upcoming events -->
+        <div id="event-list" class="card-grid"></div>
+      </div>
+    </section>
+
+    <section id="oeffnungszeiten">
+      <div class="container">
+        <h2>Öffnungszeiten</h2>
+        <!-- No data-limit: shows all upcoming opening days -->
+        <div class="box prose">
+          <ul id="opening-list" class="opening-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container prose">
+        <h2>Neuigkeiten</h2>
+        <div id="news-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: comes from js/layout.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skihütte – Clubbar</title>
+  <meta name="description" content="Clubbar in der Skihütte: Öffnungszeiten, Anlässe und Vermietung.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header (menu): comes from js/layout.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Big welcome picture: put your photo at images/hero.jpg -->
+    <section class="hero">
+      <div class="container">
+        <h1>Willkommen in der Skihütte</h1>
+        <p>Die Föhrlimatt ist die Clubhütte des STV Wegenstetten – ein gemütlicher Treffpunkt
+           für Mitglieder, Freunde und alle, die gerne zusammen feiern.</p>
+      </div>
+    </section>
+
+    <!-- The most important, regularly updated information -->
+    <section id="infos">
+      <div class="container info-grid">
+        <div class="box">
+          <h2>Nächste Events</h2>
+          <!-- Filled automatically from js/data.js -->
+          <div id="next-opening"></div>
+        </div>
+
+        <div class="box">
+          <h2>Öffnungszeiten</h2>
+          <!-- data-limit = how many upcoming opening days are shown here -->
+          <ul id="opening-list" class="opening-list" data-limit="3"></ul>
+          <p><a href="news.html#oeffnungszeiten">Alle Öffnungszeiten</a></p>
+        </div>
+
+        <div class="box">
+          <h2>Hütte mieten</h2>
+          <p>Möchten Sie einen Anlass in der Föhrlimatt durchführen? Stellen Sie noch heute
+             unkompliziert eine Anfrage online oder rufen Sie uns an.</p>
+          <a href="buchung.html" class="button">Anfrage stellen</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Kommende Anlässe</h2>
+        <!-- data-limit = how many events are shown here -->
+        <div id="event-list" class="card-grid" data-limit="3"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Neuigkeiten</h2>
+        <div id="news-list" data-limit="2"></div>
+        <p><a href="news.html" class="button secondary">Alle News</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: comes from js/layout.js -->
+  <div id="site-footer"></div>
+
+  <!-- Order matters: layout.js builds header/footer, data.js holds the content, main.js 
+   fills it in -->
+  <script src="js/layout.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
