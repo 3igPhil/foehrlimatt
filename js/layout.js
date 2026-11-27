@@ -18,7 +18,7 @@ const HEADER_HTML = `
         <a href="bilder.html">Bilder</a>
         <a href="geschichte.html">Geschichte</a>
         <a href="team.html">Team</a>
-        <a href="buchung.html">Buchung</a>
+        <a href="buchung.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -39,7 +39,7 @@ const FOOTER_HTML = `
           Contact links with icons. The icons are drawn right here (SVG),
           so nothing is loaded from WhatsApp or Instagram until someone clicks.
           WhatsApp: wa.me/ + number in international format without + or spaces.
-          Instagram: replace INSTAGRAM_NAME with the account name.
+          Instagram: instagram.com/ + account name (without @).
         -->
         <ul class="contact-links">
           <li>
@@ -61,7 +61,7 @@ const FOOTER_HTML = `
             </a>
           </li>
           <li>
-            <a href="https://www.instagram.com/INSTAGRAM_NAME/" target="_blank" rel="noopener">
+            <a href="https://www.instagram.com/foehrlimatt4317/" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
                 <rect x="3" y="3" width="18" height="18" rx="5"/>
                 <circle cx="12" cy="12" r="4"/>
