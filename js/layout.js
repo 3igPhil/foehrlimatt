@@ -18,7 +18,7 @@ const HEADER_HTML = `
         <a href="bilder.html">Bilder</a>
         <a href="geschichte.html">Geschichte</a>
         <a href="team.html">Team</a>
-        <a href="buchung.html">Contact</a>
+        <a href="buchung.html">Kontakt</a>
       </nav>
     </div>
   </header>
