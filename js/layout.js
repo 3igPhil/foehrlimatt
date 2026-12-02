@@ -11,7 +11,11 @@
 const HEADER_HTML = `
   <header class="site-header">
     <div class="container">
-      <a href="index.html" class="logo">Skihütte</a>
+      <a href="index.html" class="logo">
+        <!-- The logo file is black; css/style.css shows it in white on the green header -->
+        <img src="images/logo-foehrlimatt-huettenteam-schwarz.svg" alt="" width="52" height="52">
+        Föhrlimatt
+      </a>
       <nav class="site-nav">
         <a href="index.html">Start</a>
         <a href="news.html">News</a>
@@ -82,4 +86,12 @@ const FOOTER_HTML = `
 `;
 
 document.getElementById("site-header").outerHTML = HEADER_HTML;
+
+// Logo as the small icon in the browser tab, added here so it's on every page.
+// logo-favicon.svg is a copy of the logo that turns white in dark mode.
+const favicon = document.createElement("link");
+favicon.rel = "icon";
+favicon.type = "image/svg+xml";
+favicon.href = "images/logo-favicon.svg";
+document.head.appendChild(favicon);
 document.getElementById("site-footer").outerHTML = FOOTER_HTML;

@@ -71,11 +71,21 @@ section { padding: 48px 0; }
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   color: #fff;
   text-decoration: none;
   font-family: var(--font-heading);
   font-size: 1.4rem;
   font-weight: bold;
+}
+
+/* The logo file is black: this filter turns it white for the dark header */
+.logo img {
+  width: 52px;
+  height: 52px;
+  filter: brightness(0) invert(1);
 }
 
 .site-nav {
