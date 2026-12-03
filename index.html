@@ -26,7 +26,8 @@
     "@context": "https://schema.org",
     "@type": "BarOrPub",
     "name": "Skihütte Föhrlimatt",
-    "description": "Skihütte des STV Wegenstetten auf der Riesmatt – gemütlich einen Kaffee trinken, Events und Vermietung für eigene Anlässe.",
+    "description": "Skihütte des STV Wegenstetten – gemütlich einen Kaffee trinken 
+    etwas kleines essen oder Mieten für eigene Anlässe.",
     "url": "https://skihuette-foehrlimatt.ch/",
     "image": "https://skihuette-foehrlimatt.ch/images/vorschau-teilen.jpg",
     "telephone": "+41 79 960 43 17",
@@ -60,8 +61,8 @@
     <section class="hero">
       <div class="container">
         <h1>Willkommen in der Skihütte</h1>
-        <p>Die Föhrlimatt ist die Clubhütte des STV Wegenstetten – ein gemütlicher Treffpunkt
-           für Mitglieder, Freunde und alle, die gerne zusammen feiern.</p>
+        <p>Die Föhrlimatt ist ein begegnungsort des STV Wegenstetten – ein gemütlicher 
+          Treffpunkt für Mitglieder, Freunde und alle, die gerne zusammen die Zeit geniessen.</p>
       </div>
     </section>
 
@@ -70,12 +71,14 @@
       <div class="container info-grid">
         <div class="box">
           <h2>Nächste Events</h2>
-          <!-- Filled automatically from js/data.js -->
-          <div id="next-opening"></div>
+          <!-- Filled automatically from the events in js/data.js.
+               data-limit = how many upcoming events are shown here -->
+          <ul id="event-short-list" class="opening-list" data-limit="3"></ul>
+          <p><a href="news.html#events">Alle Events</a></p>
         </div>
 
         <div class="box">
-          <h2>Öffnungszeiten</h2>
+          <h2>Aktuelle Öffnungszeiten</h2>
           <!-- data-limit = how many upcoming opening days are shown here -->
           <ul id="opening-list" class="opening-list" data-limit="3"></ul>
           <p><a href="news.html#oeffnungszeiten">Alle Öffnungszeiten</a></p>
@@ -87,14 +90,6 @@
              unkompliziert eine Anfrage online oder rufen Sie uns an.</p>
           <a href="buchung.html" class="button">Anfrage stellen</a>
         </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <h2>Kommende Anlässe</h2>
-        <!-- data-limit = how many events are shown here -->
-        <div id="event-list" class="card-grid" data-limit="3"></div>
       </div>
     </section>
 

@@ -40,20 +40,25 @@ function esc(text) {
   return div.innerHTML;
 }
 
-// Landing page: the single next opening day.
-function renderNextOpening() {
-  const el = document.getElementById("next-opening");
+// Landing page box "Nächste Events": the next few events as a short list.
+// data-limit="3" on the container shows only the first 3.
+function renderEventShortList() {
+  const el = document.getElementById("event-short-list");
   if (!el) return;
-  const next = upcoming(SITE_DATA.openingDays)[0];
-  if (!next) {
-    el.innerHTML = `<p class="muted">Die nächsten Öffnungszeiten folgen in Kürze.</p>`;
+  const limit = Number(el.dataset.limit) || Infinity;
+  const events = upcoming(SITE_DATA.events).slice(0, limit);
+  if (events.length === 0) {
+    el.innerHTML = `<li class="muted">Die nächsten Events folgen in Kürze.</li>`;
     return;
   }
-  el.innerHTML = `
-    <p class="next-date">${esc(formatDate(next.date))}</p>
-    <p class="next-time">${esc(next.from)} – ${esc(next.to)} Uhr</p>
-    ${next.note ? `<p class="badge">${esc(next.note)}</p>` : ""}
-  `;
+  // Same look as the opening hours: date left, time right, title on its own line
+  el.innerHTML = events.map(e => `
+    <li>
+      <span>${esc(formatDate(e.date))}</span>
+      <span class="opening-time">${e.time ? `${esc(e.time)} Uhr` : ""}</span>
+      <span class="opening-note">${esc(e.title)}</span>
+    </li>
+  `).join("");
 }
 
 // List of upcoming opening days. data-limit="5" on the container shows only the first 5.
@@ -140,7 +145,7 @@ function setYear() {
   if (el) el.textContent = new Date().getFullYear();
 }
 
-renderNextOpening();
+renderEventShortList();
 renderOpeningList();
 renderEvents();
 renderNews();

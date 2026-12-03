@@ -17,7 +17,7 @@ const SITE_DATA = {
     { date: "2027-01-17", from: "09:00", to: "16:30", note: "" },
     { date: "2027-02-20", from: "11:00", to: "19:00", note: "Super-G Frauen Lenzerheide und Abfahrt Männer Garmisch" },
     { date: "2027-02-21", from: "09:30", to: "17:00", note: "Super-G Frauen Lenzerheide" },
-    { date: "2027-03-20", from: "09:00", to: "16:30", note: "Fondueplausch mit Anmeldung" },
+    { date: "2027-03-20", from: "17:00", to: "00:00", note: "Fondueplausch mit Anmeldung" },
     { date: "2027-04-18", from: "09:00", to: "16:30", note: "Sonntagsbrunch mit Anmeldung ab 13:00 Normaler Hüttenbetrieb" },
     { date: "2027-05-30", from: "09:00", to: "16:30", note: "" },
     { date: "2027-06-27", from: "09:00", to: "16:30", note: "" },
@@ -75,6 +75,13 @@ const SITE_DATA = {
 
   // News posts, newest first is not required: they are sorted automatically.
   news: [
+    {
+      date: "2026-12-02",
+      title: "Die Renovation der Skihütte ist in vollem gange",
+      text: "Durch viele Arbeitsstunden der fleissigen Freiwilligen Helfern des STV-Wegenstetten \
+      unter der Leitung der Skiliftkomission nimmt die Hütte langsam Form an. Durch den sichtlichen\
+      Fortschritt steigt die Vorfreude beim Hütten team auf die anstehende Eröffnung."
+    }
     {
       date: "2026-10-06",
       title: "Erstes Meeting des neu gegründeten Hüttenteams",
