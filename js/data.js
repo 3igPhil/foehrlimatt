@@ -77,11 +77,11 @@ const SITE_DATA = {
   news: [
     {
       date: "2026-12-02",
-      title: "Die Renovation der Skihütte ist in vollem gange",
-      text: "Durch viele Arbeitsstunden der fleissigen Freiwilligen Helfern des STV-Wegenstetten \
-      unter der Leitung der Skiliftkomission nimmt die Hütte langsam Form an. Durch den sichtlichen\
-      Fortschritt steigt die Vorfreude beim Hütten team auf die anstehende Eröffnung."
-    }
+      title: "Die Renovation der Skihütte ist in vollem Gange",
+      text: "Dank vieler Arbeitsstunden der fleissigen freiwilligen Helferinnen und Helfer des STV Wegenstetten \
+      unter der Leitung der Skiliftkommission nimmt die Hütte langsam Form an. Durch den sichtbaren \
+      Fortschritt steigt beim Hüttenteam die Vorfreude auf die anstehende Eröffnung."
+    },
     {
       date: "2026-10-06",
       title: "Erstes Meeting des neu gegründeten Hüttenteams",
