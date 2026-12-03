@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  List of all pages for search engines (Google, Bing ...).
+  Add a new <url> block here whenever you create a new page.
+  danke.html is left out on purpose (it should not appear in Google).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://skihuette-foehrlimatt.ch/</loc></url>
+  <url><loc>https://skihuette-foehrlimatt.ch/news.html</loc></url>
+  <url><loc>https://skihuette-foehrlimatt.ch/buchung.html</loc></url>
+  <url><loc>https://skihuette-foehrlimatt.ch/bilder.html</loc></url>
+  <url><loc>https://skihuette-foehrlimatt.ch/geschichte.html</loc></url>
+  <url><loc>https://skihuette-foehrlimatt.ch/team.html</loc></url>
+  <url><loc>https://skihuette-foehrlimatt.ch/impressum.html</loc></url>
+</urlset>

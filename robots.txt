@@ -1,0 +1,5 @@
+# All search engines may read the whole website.
+User-agent: *
+Allow: /
+
+Sitemap: https://skihuette-foehrlimatt.ch/sitemap.xml
