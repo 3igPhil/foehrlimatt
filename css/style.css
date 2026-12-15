@@ -129,10 +129,14 @@ section { padding: 48px 0; }
 .hero p { font-size: 1.2rem; margin: 0 0 24px; max-width: 40ch; }
 
 /* Smaller banner for the sub pages */
+/* Old ski lift photo behind the title; the green layer on top keeps the white title readable */
 .page-banner {
-  background: linear-gradient(135deg, #4a6b58, #2f4f3e);
+  background:
+    linear-gradient(to right, rgba(47, 79, 62, 0.85), rgba(47, 79, 62, 0.35)),
+    url("../images/Skilift_old.jpg") center 60% / cover no-repeat,
+    linear-gradient(135deg, #4a6b58, #2f4f3e);
   color: #fff;
-  padding: 40px 0;
+  padding: 72px 0;
 }
 
 .page-banner h1 { color: #fff; margin: 0; }
