@@ -13,12 +13,12 @@ const SITE_DATA = {
 
   // Opening days of the bar. Add the dates for the coming month here.
   openingDays: [
-    { date: "2027-01-16", from: "11:00", to: "16:30", note: "Lauberhorn Abfahrt der Männer" },
+    { date: "2027-01-16", from: "11:00", to: "16:30", note: "Lauberhornabfahrt der Männer" },
     { date: "2027-01-17", from: "09:00", to: "16:30", note: "" },
     { date: "2027-02-20", from: "11:00", to: "19:00", note: "Super-G Frauen Lenzerheide und Abfahrt Männer Garmisch" },
     { date: "2027-02-21", from: "09:30", to: "17:00", note: "Super-G Frauen Lenzerheide" },
     { date: "2027-03-20", from: "17:00", to: "00:00", note: "Fondueplausch mit Anmeldung" },
-    { date: "2027-04-18", from: "09:00", to: "16:30", note: "Sonntagsbrunch mit Anmeldung ab 13:00 Normaler Hüttenbetrieb" },
+    { date: "2027-04-18", from: "09:00", to: "16:30", note: "Sonntagsbrunch mit Anmeldung, ab 13:00 normaler Hüttenbetrieb" },
     { date: "2027-05-30", from: "09:00", to: "16:30", note: "" },
     { date: "2027-06-27", from: "09:00", to: "16:30", note: "" },
     { date: "2027-07-18", from: "09:00", to: "16:30", note: "" },
@@ -43,14 +43,14 @@ const SITE_DATA = {
     {
       date: "2027-02-20",
       time: "12:00",
-      title: "Skirennen Public viewing",
+      title: "Skirennen Public Viewing",
       text: "Liveübertragung des Super-G der Frauen in der Lenzerheide und der Abfahrt der Männer in Garmisch-Partenkirchen",
       image: "images/Frauen_Super-G.jpg"
     },
     {
       date: "2027-02-21",
       time: "12:00",
-      title: "Skirennen Public viewing",
+      title: "Skirennen Public Viewing",
       text: "Liveübertragung des Super-G der Frauen in der Lenzerheide",
       image: "images/Frauen_Super-G_2.jpg"
     },
@@ -65,7 +65,7 @@ const SITE_DATA = {
       date: "2027-04-18",
       time: "09:30",
       title: "Sonntagsbrunch",
-      text: "Gemütlicher Sonntagsbrunch in der Skihütte. Anschliessend ab 13:00 normaler Sonntags Hüttenbetrieb",
+      text: "Gemütlicher Sonntagsbrunch in der Skihütte. Anschliessend ab 13:00 Uhr normaler Hüttenbetrieb",
       image: "images/Sonntagsbrunch.jpeg"
     }
     
@@ -83,16 +83,11 @@ const SITE_DATA = {
       Fortschritt steigt beim Hüttenteam die Vorfreude auf die anstehende Eröffnung."
     },
     {
-      date: "2026-10-06",
+      date: "2026-10-05",
       title: "Erstes Meeting des neu gegründeten Hüttenteams",
       text: "Viele Ideen, riesige Motivation und jede Menge Tatendrang: Die erste offizielle Sitzung des Hüttenteams\
        war ein voller Erfolg! Die ersten Events sind bereits geplant, damit der grossen Eröffnung nichts mehr im Weg \
        steht. Bis es so weit ist, gibt es aber noch einiges zu tun – packen wir's an!"
-    },
-    {
-      date: "2026-09-15",
-      title: "Die neue Küche ist installiert",
-      text: "Platzhaltertext für eine weitere Neuigkeit."
     }
   ]
 };
