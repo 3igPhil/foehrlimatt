@@ -116,7 +116,7 @@ section { padding: 48px 0; }
   color: #fff;
   background:
     linear-gradient(to top, rgba(20, 30, 25, 0.75), rgba(20, 30, 25, 0.1)),
-    url("../images/Skihuette_Titel_Foto.jpeg") center / cover no-repeat,
+    url("../images/Skilift_old.jpg") center 60% / cover no-repeat,
     linear-gradient(135deg, #4a6b58, #2f4f3e);
 }
 

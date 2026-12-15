@@ -87,11 +87,6 @@ const FOOTER_HTML = `
 
 document.getElementById("site-header").outerHTML = HEADER_HTML;
 
-// Logo as the small icon in the browser tab, added here so it's on every page.
-// logo-favicon.svg is a copy of the logo that turns white in dark mode.
-const favicon = document.createElement("link");
-favicon.rel = "icon";
-favicon.type = "image/svg+xml";
-favicon.href = "images/logo-favicon.svg";
-document.head.appendChild(favicon);
+// The site icon (favicon) is linked directly in the <head> of every page,
+// because Google reads it from the HTML and ignores icons added by JavaScript.
 document.getElementById("site-footer").outerHTML = FOOTER_HTML;
