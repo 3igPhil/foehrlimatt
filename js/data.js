@@ -11,6 +11,10 @@
 
 const SITE_DATA = {
 
+  // Current status of the ski lift, shown at the top of the Skilift page.
+  // Change it when the lift opens or closes, e.g. "Der Skilift ist heute geöffnet."
+  skiliftStatus: "Der Skilift bleibt bis zum nächsten Schneefall geschlossen.",
+
   // Opening days of the bar. Add the dates for the coming month here.
   openingDays: [
     { date: "2027-01-16", from: "11:00", to: "16:30", note: "Lauberhornabfahrt der Männer" },

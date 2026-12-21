@@ -123,6 +123,26 @@ function renderNews() {
   `).join("");
 }
 
+// Skilift page: current status from data.js. Hidden when the text is empty.
+function renderSkiliftStatus() {
+  const el = document.getElementById("skilift-status");
+  if (!el) return;
+  el.textContent = SITE_DATA.skiliftStatus ?? "";
+  el.hidden = !SITE_DATA.skiliftStatus;
+}
+
+// Skilift page: loads the webcam pictures and refreshes them every minute.
+// The time at the end of the address stops the browser from showing an old saved picture.
+function startWebcams() {
+  const cams = document.querySelectorAll("img[data-webcam]");
+  if (cams.length === 0) return;
+  const refresh = () => cams.forEach(img => {
+    img.src = `${img.dataset.webcam}?time=${Date.now()}`;
+  });
+  refresh();
+  setInterval(refresh, 60000);
+}
+
 // Highlights the menu entry of the page you are on.
 function markActiveNav() {
   const page = location.pathname.split("/").pop() || "index.html";
@@ -149,6 +169,8 @@ renderEventShortList();
 renderOpeningList();
 renderEvents();
 renderNews();
+renderSkiliftStatus();
+startWebcams();
 markActiveNav();
 setFormRedirect();
 setYear();

@@ -19,10 +19,11 @@ const HEADER_HTML = `
       <nav class="site-nav">
         <a href="index.html">Start</a>
         <a href="news.html">News</a>
+        <a href="skilift.html">Skilift</a>
         <a href="bilder.html">Bilder</a>
         <a href="geschichte.html">Geschichte</a>
         <a href="team.html">Team</a>
-        <a href="buchung.html">Kontakt</a>
+        <a href="buchung.html">Vermietung</a>
       </nav>
     </div>
   </header>

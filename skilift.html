@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Site icon (browser tab and Google search results) -->
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="images/logo-favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <title>Skilift Föhrlimatt Wegenstetten – Betriebszeiten, Preise &amp; Webcam</title>
+  <meta name="description" content="Skilift Föhrlimatt in Wegenstetten: Betriebszeiten, Preise, Nachtskifahren, Webcam und Anfahrt.">
+
+  <!-- Preview card when the link is shared (WhatsApp, Instagram, Facebook ...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skihütte Föhrlimatt">
+  <meta property="og:locale" content="de_CH">
+  <meta property="og:title" content="Skilift Föhrlimatt Wegenstetten – Betriebszeiten, Preise &amp; Webcam">
+  <meta property="og:description" content="Skilift Föhrlimatt in Wegenstetten: Betriebszeiten, Preise, Nachtskifahren, Webcam und Anfahrt.">
+  <meta property="og:url" content="https://skihuette-foehrlimatt.ch/skilift.html">
+  <meta property="og:image" content="https://skihuette-foehrlimatt.ch/images/vorschau-teilen.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header (menu): comes from js/layout.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <div class="page-banner">
+      <div class="container"><h1>Skilift</h1></div>
+    </div>
+
+    <section>
+      <div class="container two-col">
+        <div class="prose">
+          <h2>Skilift Föhrlimatt</h2>
+          <!-- Filled automatically from skiliftStatus in js/data.js -->
+          <p id="skilift-status" class="status-note"></p>
+          <p>Kaum fällt Schnee bis ins Flachland, erfreut sich der Skilift Föhrlimatt grosser Beliebtheit
+             bei Jung und Alt. Die Schlittelpiste, die gemütliche Skihütte mit Kinderspielecke sowie eine
+             attraktive, nachts sogar beleuchtete Piste sorgen für sportliche, aber auch entspannende
+             Stunden in der Föhrlimatt.</p>
+          <p>Der STV Wegenstetten und die Skiliftkommission freuen sich, Sie bei uns begrüssen zu dürfen!</p>
+        </div>
+        <img src="images/Skilift_winter.jpg" alt="Skilift und verschneite Piste in der Föhrlimatt" class="rounded">
+      </div>
+    </section>
+
+    <section id="betriebszeiten">
+      <div class="container info-grid">
+        <div class="box">
+          <h2>Betriebszeiten</h2>
+          <p class="muted">Nur bei genügend Schnee</p>
+          <table class="price-table">
+            <tr><td>Samstag</td><td>13:15 – 16:45</td></tr>
+            <tr><td>Sonntag und allg. Feiertage</td><td>09:30 – 16:45</td></tr>
+            <tr><td>Mittwochnachmittag</td><td>13:15 – 16:45</td></tr>
+            <tr><td>Nachtskifahren Mittwoch und Freitag</td><td>19:30 – 22:00</td></tr>
+          </table>
+          <p>An den übrigen Wochentagen auf Anfrage.</p>
+          <p>Für Schulen, Vereine und Gruppen (ab 10 Personen) wird der Skilift auf Voranmeldung auch
+             ausserhalb der offiziellen Betriebszeiten bedient.</p>
+        </div>
+
+        <div class="box" id="preise">
+          <h2>Preise</h2>
+          <p class="muted">Alle Preise in CHF</p>
+          <!-- To change a price, edit the amount in the cell -->
+          <table class="price-table ticket-table">
+            <tr><th></th><th>½ Tag / Nacht</th><th>Tag</th></tr>
+            <tr><td>Kinder bis 16 Jahre</td><td>10.–</td><td>12.–</td></tr>
+            <tr><td>Lehrlinge und Studenten (mit Ausweis)</td><td>13.–</td><td>15.–</td></tr>
+            <tr><td>Erwachsene</td><td>15.–</td><td>18.–</td></tr>
+          </table>
+          <p><strong>Familienrabatt:</strong> Familien mit 3 und mehr Personen erhalten pro Karte 2.– Ermässigung.</p>
+          <p><strong>Schulen:</strong> 1. Stunde 80.–, jede weitere Stunde 50.–</p>
+          <p><strong>Gruppen und Vereine:</strong> ausserhalb der Betriebszeiten ab 10 Personen oder 150.–</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="webcam">
+      <div class="container">
+        <h2>Webcam</h2>
+        <!-- The pictures come from the server of the two cameras.
+             js/main.js loads them and refreshes them every minute. -->
+        <div class="webcam-grid">
+          <figure>
+            <img data-webcam="https://schreiber-edv.ch/foehrlimatt/currentPanorama.jpg" alt="Webcam: Bergpanorama Föhrlimatt" width="640" height="360">
+            <figcaption>Bergpanorama</figcaption>
+          </figure>
+          <figure>
+            <img data-webcam="https://schreiber-edv.ch/foehrlimatt/currentBasestation.jpg" alt="Webcam: Talstation des Skilifts" width="640" height="360">
+            <figcaption>Talstation</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <div class="container info-grid">
+        <div class="box">
+          <h2>Auskunft</h2>
+          <p>Ob der Skilift geöffnet ist, erfahren Sie unter
+             <a href="tel:+41618710601">061 871 06 01</a>.</p>
+          <p>Oder abonnieren Sie den Newsletter und erhalten Sie die aktuellen Öffnungszeiten des Skilifts per E-Mail.</p>
+          <a href="https://mailchi.mp/11ffb67af3b6/skilift" target="_blank" rel="noopener" class="button">Newsletter abonnieren</a>
+        </div>
+
+        <div class="box">
+          <h2>Anfahrt</h2>
+          <p>Wegenstetten liegt im Dreieck zwischen Rheinfelden, Frick und Sissach. Der Weg zum Skilift
+             ist von der Hauptstrasse her gut beschildert.</p>
+          <!-- Opens our own Google Business Profile "Skihütte Föhrlimatt" (cid = its fixed number at Google) -->
+          <a href="https://www.google.com/maps?cid=1381722648991248129" target="_blank" rel="noopener" class="button secondary">In Google Maps öffnen</a>
+        </div>
+
+        <div class="box">
+          <h2>Mehr zur Föhrlimatt</h2>
+          <p>Vom Pferdegespann zum Tellerlift: <a href="geschichte.html">Geschichte des Skilifts</a></p>
+          <p>Einen Anlass planen? <a href="buchung.html">Skihütte mieten</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: comes from js/layout.js -->
+  <div id="site-footer"></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
