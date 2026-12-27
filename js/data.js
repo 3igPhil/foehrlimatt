@@ -39,7 +39,7 @@ const SITE_DATA = {
   events: [
     {
       date: "2027-01-16",
-      time: "12:30",
+      time: "11:00",
       title: "Lauberhornabfahrt",
       text: "Liveübertragung der legendären Lauberhornabfahrt",
       image: "images/Lauberhornrennen.jpg"
