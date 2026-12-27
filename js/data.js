@@ -18,7 +18,7 @@ const SITE_DATA = {
   // Opening days of the bar. Add the dates for the coming month here.
   openingDays: [
     { date: "2027-01-16", from: "11:00", to: "16:30", note: "Lauberhornabfahrt der Männer" },
-    { date: "2027-01-17", from: "11:00", to: "16:30", note: "" },
+    { date: "2027-01-17", from: "09:00", to: "16:30", note: "" },
     { date: "2027-02-20", from: "11:00", to: "19:00", note: "Super-G Frauen Lenzerheide und Abfahrt Männer Garmisch" },
     { date: "2027-02-21", from: "09:30", to: "17:00", note: "Super-G Frauen Lenzerheide" },
     { date: "2027-03-20", from: "17:00", to: "00:00", note: "Fondueplausch mit Anmeldung" },
